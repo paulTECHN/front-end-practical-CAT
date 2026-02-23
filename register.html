@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>RPSafe - Register</title>
+</head>
+
+<body class="min-h-screen bg-black flex items-center justify-center p-6">
+  <main class="w-full max-w-sm bg-[#E9E5E4] rounded-[2rem] shadow-2xl overflow-hidden">
+    <div class="px-6 pt-10 pb-8">
+      <div class="text-center">
+        <h1 class="text-2xl font-extrabold">Register Here!</h1>
+        <p class="text-gray-600 text-sm mt-1">Create your student account</p>
+      </div>
+
+      <div class="mt-6 bg-white rounded-2xl shadow p-5">
+        <form action="home.html" class="space-y-4">
+          <div>
+            <label class="text-sm font-medium text-gray-700">Full Names</label>
+            <input
+              type="text"
+              placeholder="Enter your full names"
+              class="mt-2 w-full rounded-xl border border-gray-200 px-4 py-3 outline-none focus:ring-2 focus:ring-gray-300"
+              required
+            />
+          </div>
+
+          <div>
+            <label class="text-sm font-medium text-gray-700">Reg No</label>
+            <input
+              type="text"
+              placeholder="Enter your valid regno"
+              class="mt-2 w-full rounded-xl border border-gray-200 px-4 py-3 outline-none focus:ring-2 focus:ring-gray-300"
+              required
+            />
+          </div>
+
+          <div>
+            <label class="text-sm font-medium text-gray-700">Email</label>
+            <input
+              type="email"
+              placeholder="example@gmail.com"
+              class="mt-2 w-full rounded-xl border border-gray-200 px-4 py-3 outline-none focus:ring-2 focus:ring-gray-300"
+              required
+            />
+          </div>
+
+          <button
+            type="submit"
+            class="w-full rounded-xl bg-gray-800 text-white py-3 font-semibold shadow active:scale-[0.99] transition"
+          >
+            Submit
+          </button>
+        </form>
+
+        <div class="mt-4 text-center text-sm">
+          <span class="text-gray-600">Already have account?</span>
+          <a href="index.html" class="text-blue-600 font-semibold hover:underline">Sign in</a>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>RPSafe - Staff Dashboard</title>
+</head>
+
+<body class="min-h-screen bg-black flex items-center justify-center p-6">
+  <main class="w-full max-w-sm bg-white rounded-[2rem] shadow-2xl overflow-hidden">
+    <header class="px-5 pt-5">
+      <div class="flex items-center justify-between">
+        <a href="home.html" class="p-2 rounded-xl hover:bg-gray-100" aria-label="Back">←</a>
+        <div class="text-center">
+          <p class="text-xs text-gray-500">RPSafe</p>
+          <h1 class="font-bold">Staff</h1>
+        </div>
+        <div class="w-10 h-10 rounded-xl bg-gray-100 flex items-center justify-center font-semibold">SA</div>
+      </div>
+
+      <div class="mt-4 flex gap-2">
+        <span class="text-xs px-3 py-1 rounded-full bg-gray-100 font-semibold">All</span>
+        <span class="text-xs px-3 py-1 rounded-full bg-red-100 text-red-700 font-semibold">Emergency</span>
+        <span class="text-xs px-3 py-1 rounded-full bg-orange-100 text-orange-700 font-semibold">Moderate</span>
+        <span class="text-xs px-3 py-1 rounded-full bg-green-100 text-green-700 font-semibold">Normal</span>
+      </div>
+    </header>
+
+    <section class="px-5 mt-5 pb-24 space-y-3">
+      <!-- Card 1 -->
+      <a href="alert-details.html" class="block rounded-2xl border p-4 hover:bg-gray-50">
+        <div class="flex items-center justify-between">
+          <p class="font-bold">Emergency Alert</p>
+          <span class="text-xs px-2 py-1 rounded-full bg-red-100 text-red-700 font-semibold">High</span>
+        </div>
+        <p class="text-sm text-gray-600 mt-1">Student: Paul N.</p>
+        <p class="text-xs text-gray-500 mt-2">Location: Kigali (UI)</p>
+        <p class="text-xs text-gray-400 mt-1">2 minutes ago</p>
+      </a>
+
+      <!-- Card 2 -->
+      <a href="alert-details.html" class="block rounded-2xl border p-4 hover:bg-gray-50">
+        <div class="flex items-center justify-between">
+          <p class="font-bold">Moderate Alert</p>
+          <span class="text-xs px-2 py-1 rounded-full bg-orange-100 text-orange-700 font-semibold">Medium</span>
+        </div>
+        <p class="text-sm text-gray-600 mt-1">Student: Aline K.</p>
+        <p class="text-xs text-gray-500 mt-2">Location: Near campus gate (UI)</p>
+        <p class="text-xs text-gray-400 mt-1">10 minutes ago</p>
+      </a>
+
+      <!-- Card 3 -->
+      <a href="alert-details.html" class="block rounded-2xl border p-4 hover:bg-gray-50">
+        <div class="flex items-center justify-between">
+          <p class="font-bold">Normal Report</p>
+          <span class="text-xs px-2 py-1 rounded-full bg-green-100 text-green-700 font-semibold">Low</span>
+        </div>
+        <p class="text-sm text-gray-600 mt-1">Student: Eric M.</p>
+        <p class="text-xs text-gray-500 mt-2">Location: Off-campus (UI)</p>
+        <p class="text-xs text-gray-400 mt-1">1 hour ago</p>
+      </a>
+    </section>
+
+    <!-- Bottom nav -->
+    <nav class="fixed bottom-6 left-0 right-0 flex justify-center">
+      <div class="w-full max-w-sm px-6">
+        <div class="bg-white border shadow rounded-2xl px-4 py-3 flex justify-around text-sm">
+          <a class="text-gray-600 hover:text-gray-900" href="home.html">Home</a>
+          <a class="font-semibold text-blue-600" href="staff.html">Staff</a>
+          <a class="text-gray-600 hover:text-gray-900" href="profile.html">Profile</a>
+        </div>
+      </div>
+    </nav>
+  </main>
+</body>
+</html>
